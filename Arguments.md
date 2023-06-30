@@ -25,3 +25,4 @@ var result = Evaluator.Evaluate<double>(source, 1.2, 1.5);
 			
 Console.WriteLine(result); // output: 2.7
 ```
+Try it out: https://dotnetfiddle.net/2i3ZLI
