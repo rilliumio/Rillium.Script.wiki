@@ -15,7 +15,7 @@ var x = 1.1;
 Strings can be initialized using `"` or a `'`.
 ```ts
 var foo = "foo";
-var bar = 'bar';
+var bar = 'bar'; // foobar
 return foo + bar;		
 ```
 Try it out: https://dotnetfiddle.net/elUYnV
