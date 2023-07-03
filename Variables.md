@@ -14,7 +14,7 @@ var x = 1.1;
 ## Strings
 Strings can be initialized using `"` or a `'`.
 ```ts
-var foo = ""foo"";
+var foo = "foo";
 var bar = 'bar';
 return foo + bar;		
 ```
