@@ -18,7 +18,7 @@ Console.WriteLine(y); // 1
 double z = Evaluator.Evaluate<double>("1.5 * 2.0 + 3.0 / 2.0");
 Console.WriteLine(z); // 4.5
 ```
-Try it out: https://dotnetfiddle.net/U4F4Nx
+Try it out: https://dotnetfiddle.net/sVTo04
 
 ## Features
 * Syntax is similar to c# working with primitive types.
