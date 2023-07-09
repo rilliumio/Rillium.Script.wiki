@@ -30,3 +30,5 @@ Console.WriteLine(z); // 4.5
 ```
 Try it out: https://dotnetfiddle.net/sVTo04
 
+## Continue
+In the above example, variables are initialized from within the script. You can also pass in arguments when evaluating the script.
