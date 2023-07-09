@@ -29,3 +29,4 @@ double z = Evaluator.Evaluate<double>("1.5 * 2.0 + 3.0 / 2.0");
 Console.WriteLine(z); // 4.5
 ```
 Try it out: https://dotnetfiddle.net/sVTo04
+
