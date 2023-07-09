@@ -1,6 +1,21 @@
+<style>
+.callout {
+  padding: 1em;
+  margin: 1em 0;
+  border-radius: 3px;
+  border: 1px solid #c0c0c0;
+  background-color: #f0f0f0;
+  color: #333;
+  font-weight: bold;
+}
+</style>
+
 Rillium.Script can evaluate simple math expressions without declaring any variables, for example `1 + 2 * 3` is a valid expression. The same result can also be achieved using variables such: `var a = 1; var b = 2; var c = 3; return a + b * c;`
 
-Take a look at the following example:
+> This is a callout note.
+{: .callout}
+
+Take a look at the c#:
 
 ```cs
 using Rillium.Script;
