@@ -28,7 +28,7 @@ Console.WriteLine(y); // 1
 double z = Evaluator.Evaluate<double>("1.5 * 2.0 + 3.0 / 2.0");
 Console.WriteLine(z); // 4.5
 ```
-Try it out: https://dotnetfiddle.net/sVTo04
+Try it out: https://dotnetfiddle.net/StfVV1
 
 ## Continue
 In the above example, variables are initialized from within the script. You can also pass in [arguments](https://github.com/rilliumio/Rillium.Script/wiki/Arguments) when evaluating the script.
