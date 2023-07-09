@@ -20,3 +20,10 @@ return foo + bar; // foobar
 ```
 Try it out: https://dotnetfiddle.net/VTwh3e
 
+## Arrays
+Strings can be initialized using `"` or a `'`.
+```ts
+var foo = "foo";
+var bar = 'bar';
+return foo + bar; // foobar
+```
