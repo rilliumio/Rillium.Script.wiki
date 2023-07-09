@@ -11,7 +11,7 @@ x = 1.1;
 var x = 1.1;
 ```
 
-## Strings
+## String
 Strings can be initialized using `"` or a `'`.
 ```ts
 var foo = "foo";
@@ -20,7 +20,7 @@ return foo + bar; // foobar
 ```
 Try it out: https://dotnetfiddle.net/VTwh3e
 
-## Arrays
+## Array
 Arrays support are initialized using the following syntax:
 ```ts
  var x = [2,4,8];
