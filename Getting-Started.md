@@ -3,7 +3,7 @@ Use NuGet to integrate and stay up-to-date with the latest version of Rillium.Sc
 https://www.nuget.org/packages/Rillium.Script
 
 ## Evaluating Expressions
-Rillium.Script can evaluate simple math expressions without declaring any variables, for example `1 + 2 * 3` is a valid expression. The same result can also be achieved using variables such:
+Rillium.Script can evaluate simple math expressions without declaring any [variables](https://github.com/rilliumio/Rillium.Script/wiki/Variables), for example `1 + 2 * 3` is a valid expression. The same result can also be achieved using variables such:
 ```ts
 var a = 1;
 var b = 2;
