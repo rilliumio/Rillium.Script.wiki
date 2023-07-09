@@ -1,3 +1,7 @@
+Rillium.Script can evaluate simple math expressions without declaring any variables, for example `1 + 2 * 3` is a valid expression. The same result can also be achieved using variables such: `var a = 1; var b = 2; var c = 3; return a + b * c;`
+
+Take a look at the following example:
+
 ```cs
 using Rillium.Script;
 
